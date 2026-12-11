@@ -1,6 +1,6 @@
 ## I'm Jesus
 
-Software Engineer and Cybersecurity Practitioner (eJPT certified) with 5 years building and hardening web/mobile applications (React Native, Node.js, Django, NestJS). Interested in discovering and remediating OWASP Top 10 through internal vulnerability assessments, secure development lifecycle, and DevSecOps practices. Actively transitioning into Web Penetration Testing and Application Security.
+Application Security Engineer with 5+ years building production applications (React, Node.js, FastAPI) and hands-on offensive security experience across web, mobile, and Active Directory environments. Bridges the gap between development and security, able to review code, model threats, and exploit vulnerabilities. Experienced with SAST/DAST tooling, OWASP Top 10 remediation, and emerging attack surfaces including LLM security (OWASP LLM Top 10). eJPT · Web-RTA certified.
 
 <p align="left">
   <!--<a href="https://github.com/kur0bai"><img title="GitHub" src="https://img.shields.io/badge/-Github-black?style=for-the-badge&logo=github&logoColor=white&link=https://github.com/kur0bai"></a>-->
